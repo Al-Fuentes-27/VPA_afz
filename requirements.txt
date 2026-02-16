@@ -1,0 +1,29 @@
+Python packages that the VPA depends on.
+
+1. pip install --user pygame==2.5.2
+
+2. pip install soundfile       -->  pip install --user soundfile==0.13.1
+
+3. pip install openai-whisper  -->  pip install --user openai-whisper==20240930
+
+4. pip install mutagen         -->  pip install --user mutagen==1.47.0
+
+5.                             -->  pip install --user numpy==1.24.0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

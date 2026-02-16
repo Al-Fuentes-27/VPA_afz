@@ -1,0 +1,2 @@
+# Change the following file path to the path that locates your music files.
+P:\\Music
